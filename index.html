@@ -351,7 +351,7 @@ canvas#radar { max-width: 400px; width: 100%; }
 <div id="landing">
   <div class="eyebrow">Brian Pelow &middot; Platform Engineering</div>
   <h1 class="hero-title">Platform <span>Maturity</span><br>Assessment</h1>
-  <p class="hero-sub">Six domains. Twenty questions. A scored report with specific recommendations and reference implementations.</p>
+  <p class="hero-sub">Six domains. Twenty-six questions. A scored report with specific recommendations and reference implementations.</p>
   <div class="domain-pills">
     <div class="domain-pill">Delivery</div>
     <div class="domain-pill">Reliability</div>
@@ -449,6 +449,8 @@ const DOMAINS = [
       { text: 'Compliance controls are encoded as policy-as-code and automatically evaluated.', min: 'Narrative controls in documents', max: 'Machine-readable controls evaluated at every deploy' },
       { text: 'Your change management process generates an audit trail automatically.', min: 'Manual CAB packages', max: 'Automated evidence generation with risk scoring' },
       { text: 'Access controls and secrets management follow least-privilege principles.', min: 'Shared credentials / ad hoc', max: 'Zero-trust, automated rotation, full audit trail' },
+      { text: 'Every agent acts under its own identity, with scoped, short-lived credentials, never a shared service account or a person\'s token.', min: 'Agents use shared or personal credentials', max: 'Per-agent identity, scoped and short-lived, traceable to the person who delegated it' },
+      { text: 'Agents get least agency: tool grants are scoped to the task, and consequential actions need a separate approval.', min: 'Agents inherit broad standing access', max: 'Task-scoped tool grants, consequential calls gated' },
     ]
   },
   {
@@ -483,7 +485,8 @@ const DOMAINS = [
       { text: 'AI systems in production maintain a complete decision record (input, model, parameters, output) for replay.', min: 'No decision records', max: 'Full replay capability with hash integrity' },
       { text: 'Your engineering organization has a model registry tracking every model version in production.', min: 'No model registry', max: 'Full registry with deployment authorization workflow' },
       { text: 'Platform maturity is self-assessed automatically with evidence collected from your systems.', min: 'Not measured', max: 'Automated assessment with audit-ready evidence' },
-      { text: 'Attribution is a first-class requirement: every agent and automated action has a named human owner.', min: 'No attribution model', max: 'Complete attribution with audit trail for all automated actions' },
+      { text: 'Authority is verified, not asserted: for any agent action you can show which person delegated it and that they had the authority to.', min: 'Agents act on whatever they are permitted to do', max: 'Delegation recorded and checked before every consequential action' },
+      { text: 'Agent runs are traced end to end, including the model that actually answered and the source of each instruction the agent acted on.', min: 'Agent activity is not traced', max: 'Every step traced, with the resolved model and instruction source recorded' },
     ]
   }
 ];
@@ -519,6 +522,7 @@ const RECOMMENDATIONS = {
   ],
   governance: [
     { threshold: 2, priority: 'high', text: 'AI systems without decision records are an existential liability in regulated industries. Implement a decision record layer with hash integrity for every AI system making consequential decisions.', repo: 'ai-governance-framework', url: 'https://github.com/brianpelow/ai-governance-framework' },
+    { threshold: 3, priority: 'high', text: 'Test whether your controls can tell an agent that was authorized from one that only claims to be. Inject unverified-authority and goal-hijack failures and measure what your controls miss.', repo: 'compliance-chaos-engineer', url: 'https://github.com/brianpelow/compliance-chaos-engineer' },
     { threshold: 3, priority: 'medium', text: 'A model registry is the highest-value, lowest-cost governance control available. Implement one now before the next model update. Two to four weeks of engineering effort closes the most universal replay gap.', repo: 'ai-governance-framework', url: 'https://github.com/brianpelow/ai-governance-framework' },
     { threshold: 4, priority: 'low', text: 'Automate your platform governance scorecard with evidence collection across all maturity domains to generate audit-ready compliance artifacts continuously.', repo: 'platform-conductor', url: 'https://github.com/brianpelow/platform-conductor' },
   ],

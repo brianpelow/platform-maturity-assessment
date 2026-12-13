@@ -1,23 +1,23 @@
 # platform-maturity-assessment
 
-> Interactive platform maturity assessment for engineering leaders. Six domains, twenty questions, scored report with prioritized recommendations and reference implementations.
+> Interactive platform maturity assessment for engineering leaders. Six domains, twenty-six questions, scored report with prioritized recommendations and reference implementations.
 
 ## Try it
 
-**[brianpelow.github.io/maturity](https://brianpelow.github.io/maturity)**
+**[brianpelow.github.io/platform-maturity-assessment](https://brianpelow.github.io/platform-maturity-assessment/)**
 
 ## What it covers
 
-Six domains across 20 questions:
+Six domains across 26 questions:
 
 | Domain | What it measures |
 |--------|-----------------|
 | Delivery | Deployment frequency, pipeline automation, change failure rate |
 | Reliability | SLOs, MTTR, incident response, error budgets |
-| Security | Policy-as-code, compliance automation, audit trail generation |
+| Security | Policy-as-code, compliance automation, audit trail generation, agent identity, least agency |
 | Dev Experience | Scaffolding speed, service catalog, PR automation, toil ratio |
 | Observability | Correlated telemetry, root cause speed, tech debt tracking |
-| Governance | AI decision records, model registry, attribution, automated evidence |
+| Governance | AI decision records, model registry, verified authority, agent tracing, automated evidence |
 
 ## How it works
 
@@ -38,6 +38,7 @@ Every recommendation links to a working repo that implements the solution:
 - [PlatformSLOBoard](https://github.com/brianpelow/PlatformSLOBoard) -- SLO tracking, error budgets
 - [ai-governance-framework](https://github.com/brianpelow/ai-governance-framework) -- replay imperative
 - [platform-maturity-model](https://github.com/brianpelow/platform-maturity-model) -- 5-level framework
+- [compliance-chaos-engineer](https://github.com/brianpelow/compliance-chaos-engineer) -- tests whether controls catch unverified agent authority
 
 ## License
 
