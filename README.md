@@ -32,7 +32,7 @@ Each question is scored 1-5 via slider. The assessment produces:
 
 Every recommendation links to a working repo that implements the solution:
 
-- [orbit-platform](https://github.com/brianpelow/orbit-platform) -- policy-as-code, deployment gates
+- [image-governance-pipeline](https://github.com/brianpelow/image-governance-pipeline) -- policy-as-code, deployment gates
 - [cab-automation](https://github.com/brianpelow/cab-automation) -- CAB risk scoring, audit trail
 - [IncidentPilot](https://github.com/brianpelow/IncidentPilot) -- automated incident response
 - [PlatformSLOBoard](https://github.com/brianpelow/PlatformSLOBoard) -- SLO tracking, error budgets

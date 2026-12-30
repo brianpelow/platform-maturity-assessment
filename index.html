@@ -497,7 +497,7 @@ const LEVEL_COLORS = ['', '#ef4444', '#f59e0b', '#6c63ff', '#10b981', '#10b981']
 const RECOMMENDATIONS = {
   delivery: [
     { threshold: 2, priority: 'high', text: 'Your deployment pipeline lacks policy enforcement. Implement automated CAB risk scoring and deployment gates that block production deploys until compliance requirements are met.', repo: 'cab-automation', url: 'https://github.com/brianpelow/cab-automation' },
-    { threshold: 3, priority: 'medium', text: 'Standardize your deployment pipeline with policy-as-code. Every deploy should automatically generate a change record and evaluate against encoded compliance controls.', repo: 'orbit-platform', url: 'https://github.com/brianpelow/orbit-platform' },
+    { threshold: 3, priority: 'medium', text: 'Standardize your deployment pipeline with policy-as-code. Every deploy should automatically generate a change record and evaluate against encoded compliance controls.', repo: 'image-governance-pipeline', url: 'https://github.com/brianpelow/image-governance-pipeline' },
     { threshold: 4, priority: 'low', text: 'Consider encoding deployment frequency targets as SLOs and tracking them alongside reliability metrics for a complete delivery picture.', repo: 'PlatformSLOBoard', url: 'https://github.com/brianpelow/PlatformSLOBoard' },
   ],
   reliability: [
@@ -506,7 +506,7 @@ const RECOMMENDATIONS = {
     { threshold: 4, priority: 'low', text: 'Consider connecting your SLO data to your DORA metrics for a complete reliability and delivery picture across teams.', repo: 'TeamHealthRadar', url: 'https://github.com/brianpelow/TeamHealthRadar' },
   ],
   security: [
-    { threshold: 2, priority: 'high', text: 'Narrative compliance controls cannot be evaluated at deploy time. The highest-value investment is encoding your top 5 compliance controls as OPA Rego policies that block non-compliant deployments.', repo: 'orbit-platform', url: 'https://github.com/brianpelow/orbit-platform' },
+    { threshold: 2, priority: 'high', text: 'Narrative compliance controls cannot be evaluated at deploy time. The highest-value investment is encoding your top 5 compliance controls as OPA Rego policies that block non-compliant deployments.', repo: 'image-governance-pipeline', url: 'https://github.com/brianpelow/image-governance-pipeline' },
     { threshold: 3, priority: 'medium', text: 'Your compliance evidence is assembled manually. Automate CAB package generation with AI-generated executive summaries and risk scoring before every production deployment.', repo: 'cab-automation', url: 'https://github.com/brianpelow/cab-automation' },
     { threshold: 4, priority: 'low', text: 'Map your existing controls to SOC2, ISO 27001, and PCI-DSS frameworks to identify gaps and generate compliance narratives automatically.', repo: 'mcp-compliance-grc', url: 'https://github.com/brianpelow/mcp-compliance-grc' },
   ],
